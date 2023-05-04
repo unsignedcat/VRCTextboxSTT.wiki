@@ -1,3 +1,9 @@
+### v1.4.2 Changelog
+- change some default config settings
+   - mode is set to "once_continuous" by default now.
+   - SteamVR Overlay enabled by default now.
+- Fixed setting VAD in the UI not saving.
+
 ### v1.4.1 Changelog
 - removes the requirements of git being installed by using a portable instance.
     - If the portable instance doesnt exist, the locally installed version is used.
