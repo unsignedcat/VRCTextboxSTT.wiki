@@ -1,3 +1,13 @@
+### v1.5.0 Changelog
+- Rewrite of Launcher code in C#, as an embedded batch file is suspicious to alot of antivirus programs.
+    - This Launcher requires [.NET 4.8.1](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net481-web-installer), which should come pre installed with Windows.
+
+### v1.4.3 Changelog
+- Checking for updates is now done without command line windows popping up every time.
+- Update progress is now shown in the program.
+- Some Requirements are locked to certain versions, to prevent big updates of dependencies to break the program.
+- A few background fixes for the development side of things.
+
 ### v1.4.2 Changelog
 - change some default config settings
    - mode is set to "once_continuous" by default now.
