@@ -1,6 +1,6 @@
 ### v1.5.0 Changelog
 - Rewrite of Launcher code in C#, as an embedded batch file is suspicious to alot of antivirus programs.
-    - This Launcher requires [.NET 4.8.1](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net481-web-installer), which should come pre installed with Windows.
+    - This Launcher requires [.NET 4.8.1](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net481-web-installer), which should come pre installed with Windows 10 and up.
 
 ### v1.4.3 Changelog
 - Checking for updates is now done without command line windows popping up every time.
