@@ -1,3 +1,11 @@
+### v1.5.2 Changelog
+- bump some dependencies on versions.
+- fix audio feedback option not being loaded correctly, causing it to jump to the "ON" state when the settings menu is opened.
+
+### v1.5.1 Changelog
+- Shows an error when missing dependencies instead of just not showing anything.
+- bump some dependencies on versions (Updating might take a bit longer this time, because of updating torch)
+
 ### v1.5.0 Changelog
 - Rewrite of Launcher code in C#, as an embedded batch file is suspicious to alot of antivirus programs.
     - This Launcher requires [.NET 4.8.1](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net481-web-installer), which should come pre installed with Windows 10 and up.
