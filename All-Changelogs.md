@@ -1,3 +1,8 @@
+### v1.5.3 Changelog
+- pip cache and temp files are now cached locally in the python/cache folder and get cleared when not needed anymore.
+- Some exception handling for the Installer.
+- bump some dependencies.
+
 ### v1.5.2 Changelog
 - bump some dependencies on versions.
 - fix audio feedback option not being loaded correctly, causing it to jump to the "ON" state when the settings menu is opened.
