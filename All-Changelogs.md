@@ -1,3 +1,6 @@
+### v1.5.5 Changelog
+- bump ctranslate and faster-whisper dependencies
+
 ### v1.5.4 Changelog
 - Fixed a cast error, causing the settings to get saved incorrectly and crash the program.
 - Added some additional exception handling to getting audio devices, to prevent the settings menu from bugging out when a device cant be recognized.
