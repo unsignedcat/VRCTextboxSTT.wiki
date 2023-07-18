@@ -1,3 +1,6 @@
+### v1.5.6 Changelog
+- Fixes a logging issue with the newer ctranslate version, causing it not to start.
+
 ### v1.5.5 Changelog
 - bump ctranslate and faster-whisper dependencies
 
