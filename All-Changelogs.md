@@ -1,3 +1,13 @@
+### v1.6.0 Changelog
+- added a small force update batch file in the src folder, just in case something breaks.
+- bump a few dependencies
+   - bump ctranslate to 3.17.1
+   - bump faster-whisper to 0.7.1
+- ***Clipboard actions!*** #8 
+   - Copy the last transcription to Clipboard, either manually or automatically
+- ***SteamVR Overlay Timeout*** #9 
+   - A seperate timeout for the SteamVR overlay, you can find that timeout setting in the overlay settings in the settings menu.
+
 ### v1.5.6 Changelog
 - Fixes a logging issue with the newer ctranslate version, causing it not to start.
 
