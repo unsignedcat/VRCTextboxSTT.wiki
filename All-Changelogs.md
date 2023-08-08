@@ -1,3 +1,11 @@
+### v1.6.2 Changelog
+- bump ctranslate to 3.18.0
+- add some exception handling to browser source
+
+### v1.6.1 Changelog
+- try to prevent hallucinations by enforcing a lower logprob
+- Limit temperatures to 0.0, as multiple temperatures cause occasional long latencies
+
 ### v1.6.0 Changelog
 - added a small force update batch file in the src folder, just in case something breaks.
 - bump a few dependencies
