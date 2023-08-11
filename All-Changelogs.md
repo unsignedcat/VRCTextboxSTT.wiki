@@ -1,3 +1,17 @@
+### v1.7.2-Beta Changelog
+- Fix timeout_time and pause_threshold always resetting
+
+### v1.7.1-Beta Changelog
+- Fix KAT charsync
+- update force_update.bat for CPU only installs
+- updater ignore Beta, unless already in Beta for future beta versions. (opt-in in the works)
+
+### v1.7.0-Beta Changelog
+- Support for OSCQuery! 
+   - Automatically finds a port to recieve data from VRChat from. This removes the need for routing applications.
+   - Set OSC Server port to 0 in the settings to use the automatic discovery of OSCQuery
+   - This change doesnt effect anyone that uses TextboxSTT with VRChats textbox exclusively, only people that use KAT.
+
 ### v1.6.2 Changelog
 - bump ctranslate to 3.18.0
 - add some exception handling to browser source
