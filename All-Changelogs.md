@@ -1,3 +1,6 @@
+### v1.7.3-Beta Changelog
+- Don't advertise the OSCQuery endpoint when using the default OSC port (9001)
+
 ### v1.7.2-Beta Changelog
 - Fix timeout_time and pause_threshold always resetting
 
