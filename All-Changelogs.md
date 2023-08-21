@@ -1,3 +1,13 @@
+### v1.8.0 Changelog
+- ***Support for OSCQuery!*** (Experimental)
+   - Automatically finds a port to recieve data from VRChat from. This removes the need for routing applications, if you need to use them.
+   - Set OSC Server port to 0 in the settings to use the automatic discovery of OSCQuery.
+   - If you dont want to use OSCQuery or you dont have a need for it, just leave the port at 9001.
+- ***You can now disable the OSC Server completely by setting the port to -1***, this is useful for someone that isnt going to use KAT.
+- Fix timeout_time and pause_threshold always resetting
+- update force_update.bat for CPU only installs
+- updater ignores Beta versions, unless already in Beta for future beta versions. (opt-in in the works)
+
 ### v1.7.3-Beta Changelog
 - Don't advertise the OSCQuery endpoint when using the default OSC port (9001)
 
