@@ -1,3 +1,6 @@
+### v1.8.1 Changelog
+- fixed a dependency issue that caused the program to fail installing.
+
 ### v1.8.0 Changelog
 - ***Support for OSCQuery!*** (Experimental)
    - Automatically finds a port to recieve data from VRChat from. This removes the need for routing applications, if you need to use them.
