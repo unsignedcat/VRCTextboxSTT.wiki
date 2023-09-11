@@ -1,5 +1,3 @@
-# Installing and Updating TextboxSTT
-
 - Install the [Requirements](https://github.com/I5UCC/VRCTextboxSTT#requirements)
 
 - Download and unpack this release of TextboxSTT
