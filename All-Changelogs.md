@@ -1,3 +1,16 @@
+### v1.8.4 Changelog
+- potentially fix a cuda related problem.
+- force_update.bat now cleans some broken packages.
+
+### v1.8.3 Changelog
+- fix some KAT parameters sending, even tho KAT is disabled #16 
+- bumped a bunch of dependencies
+- fix small bug with obs only mode
+
+### v1.8.2 Changelog
+- fix translation quantization error
+- bump ctranslate2 to 3.19.0
+
 ### v1.8.1 Changelog
 - fixed a dependency issue that caused the program to fail installing.
 
