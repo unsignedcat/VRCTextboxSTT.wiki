@@ -15,6 +15,7 @@ With default settings, this program has following requirements:
 > [!NOTE]
 > Depending on settings changed in the program those requirements can change exponentially: <br>
 > Example VRAM usages: <br>
+> ~150MB with tiny.en <br>
 > ~200MB with base.en <br>
 > ~400MB with small.en <br>
 > ~500MB with distil-medium.en <br>
