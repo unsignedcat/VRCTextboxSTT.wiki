@@ -13,11 +13,11 @@ With default settings, this program has following requirements:
   - ~400MB of available RAM.
 
 > [!NOTE]
-> Depending on settings changed in the program those requirements can change exponentially:
-> Example VRAM usages:
-> ~200MB with base.en
-> ~400MB with small.en
-> ~500MB with distil-medium.en
-> ~900MB with medium.en
-> ~900MB with distil-large-v2
+> Depending on settings changed in the program those requirements can change exponentially: <br>
+> Example VRAM usages: <br>
+> ~200MB with base.en <br>
+> ~400MB with small.en <br>
+> ~500MB with distil-medium.en <br>
+> ~900MB with medium.en <br>
+> ~900MB with distil-large-v2 <br>
 > ~1.7GB with large-v2
