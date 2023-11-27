@@ -1,3 +1,29 @@
+### v1.10.0 Changelog
+- Websocket support! 
+  - Just a simple websocket at port 8765, you can change that port to whatever you want.<br>
+![grafik](https://github.com/I5UCC/VRCTextboxSTT/assets/43730681/a0a6dacd-e7ee-4bc2-b4a4-a499ce120779)
+- 7tv support in browsersouce!
+![image](https://github.com/I5UCC/VRCTextboxSTT/assets/43730681/6b701c71-9e79-49f4-9af6-1502bfe2bfe4)
+![image](https://github.com/I5UCC/VRCTextboxSTT/assets/43730681/4f05501e-ecb0-4f1a-a682-8f65aa4176b1)
+  - put your 7tv emote set id into the obs source settings, you can find that id by clicking on your emote set on the 7tv website and taking the long string from the url. example: "https://7tv.app/emote-sets/656419ccc27ad540196752b2" the id here would be `656419ccc27ad540196752b2`
+- bump a bunch of dependencies.
+
+### v1.9.1 Changelog
+- updating is now always done over the force_update.bat to ensure consistency
+- a few little bug fixes in installing and updating logic
+- more logging for debugging
+
+### v1.9.0 Changelog
+- bump ctranslate2 to 3.21.0 to add: **support for [distil-whisper](https://github.com/huggingface/distil-whisper)!**
+  - a distilled version of the whisper models that is 6 times faster, 49% smaller, all at the cost of being a bit less accurate.
+  - Currently available are only distil-medium and distil-large-v2, both are currently not Multilingual, so english only.
+  - you need to select the models manually! <br>
+![282268698-e65906da-1ce6-4cf4-b659-d7874d18a5c7](https://github.com/I5UCC/VRCTextboxSTT/assets/43730681/59bf2410-2265-47a5-8cbe-7a4b49a4c3d4)
+
+### v1.8.5 Changelog
+- fix sending KAT_Pointer even tho KAT is turned off in the settings (for real this time)
+- log used device for debugging purposes
+
 ### v1.8.4 Changelog
 - potentially fix a cuda related problem.
 - force_update.bat now cleans some broken packages.
