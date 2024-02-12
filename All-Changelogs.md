@@ -1,3 +1,20 @@
+### v1.11.0 Changelog
+- Custom Message formats for Translations #17
+  - Gives the ability to show both the original transcription in combination with a Translation. you can configure the format of the output in the Translation Settings:
+![grafik](https://github.com/I5UCC/VRCTextboxSTT/assets/43730681/5397555a-0ad8-4f9d-aa8c-62847e97e191)
+  {1} being the original transcription and {2} being the Translation.
+  As an example of an output with translation between English -> German: `Thank you! (Danke!)`
+- SteamVR Overlay font changes #18
+  - uses NotoSans by default now to support more languages by default.
+  - Additionally, It switches between different NotoSans versions for CJK (Chinese, Japanese, Korean) when needed.
+- limiting Max samples for longform transcription to reduce load in long sentences, especially useful when transcribing real time.
+- some changes to fight hallucinations, (things like spamming `you you you` or `Thank you for watching!` and similar.
+- small optimizations and fixes for inconsistencies.
+
+### v1.10.1 Changelog
+- Added distil-small.en to models
+- bumped dependencies, some of them security fixes
+
 ### v1.10.0 Changelog
 - Websocket support! 
   - Just a simple websocket at port 8765, you can change that port to whatever you want.<br>
