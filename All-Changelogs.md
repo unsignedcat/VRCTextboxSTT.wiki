@@ -1,7 +1,7 @@
 ### v1.11.0 Changelog
 - Custom Message formats for Translations #17
-  - Gives the ability to show both the original transcription in combination with a Translation. you can configure the format of the output in the Translation Settings:
-![grafik](https://github.com/I5UCC/VRCTextboxSTT/assets/43730681/5397555a-0ad8-4f9d-aa8c-62847e97e191)
+  - Gives the ability to show both the original transcription in combination with a Translation. you can configure the format of the output in the Translation Settings: <br>
+![grafik](https://github.com/I5UCC/VRCTextboxSTT/assets/43730681/5397555a-0ad8-4f9d-aa8c-62847e97e191) <br>
   {1} being the original transcription and {2} being the Translation.
   As an example of an output with translation between English -> German: `Thank you! (Danke!)`
 - SteamVR Overlay font changes #18
