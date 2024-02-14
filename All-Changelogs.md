@@ -1,3 +1,12 @@
+### v1.11.2 Changelog
+- Basically redid the whole websocket Implementation
+- Websocket implementation now supports both acting as a Server and a Client.
+![grafik](https://github.com/I5UCC/VRCTextboxSTT/assets/43730681/5d8552f4-ed52-495f-9ee4-42b87852e5b1)
+
+### v1.11.1 Changelog
+- fix some issues with obs_only replacements
+- fix "is_finished" logic and add finished parameter to websocket
+
 ### v1.11.0 Changelog
 - Custom Message formats for Translations #17
   - Gives the ability to show both the original transcription in combination with a Translation. you can configure the format of the output in the Translation Settings: <br>
