@@ -1,6 +1,6 @@
-- Install the [Requirements](https://github.com/I5UCC/VRCTextboxSTT#requirements)
+- Install the [Requirements](https://github.com/unsignedcat/VRCTextboxSTT#requirements)
 
-- Download and unpack [the latest release](https://github.com/I5UCC/VRCTextboxSTT/releases/latest) of TextboxSTT
+- Download and unpack [the latest release](https://github.com/unsignedcat/VRCTextboxSTT/releases/latest) of TextboxSTT
 
 - Launch TextboxSTT.exe
 

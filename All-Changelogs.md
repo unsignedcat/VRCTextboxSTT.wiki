@@ -1,7 +1,7 @@
 ### v1.11.2 Changelog
 - Basically redid the whole websocket Implementation
 - Websocket implementation now supports both acting as a Server and a Client.
-![grafik](https://github.com/I5UCC/VRCTextboxSTT/assets/43730681/5d8552f4-ed52-495f-9ee4-42b87852e5b1)
+![grafik](https://github.com/unsignedcat/VRCTextboxSTT/assets/43730681/5d8552f4-ed52-495f-9ee4-42b87852e5b1)
 
 ### v1.11.1 Changelog
 - fix some issues with obs_only replacements
@@ -10,7 +10,7 @@
 ### v1.11.0 Changelog
 - Custom Message formats for Translations #17
   - Gives the ability to show both the original transcription in combination with a Translation. you can configure the format of the output in the Translation Settings: <br>
-![grafik](https://github.com/I5UCC/VRCTextboxSTT/assets/43730681/5397555a-0ad8-4f9d-aa8c-62847e97e191) <br>
+![grafik](https://github.com/unsignedcat/VRCTextboxSTT/assets/43730681/5397555a-0ad8-4f9d-aa8c-62847e97e191) <br>
   {1} being the original transcription and {2} being the Translation.
   As an example of an output with translation between English -> German: `Thank you! (Danke!)`
 - SteamVR Overlay font changes #18
@@ -27,10 +27,10 @@
 ### v1.10.0 Changelog
 - Websocket support! 
   - Just a simple websocket at port 8765, you can change that port to whatever you want.<br>
-![grafik](https://github.com/I5UCC/VRCTextboxSTT/assets/43730681/a0a6dacd-e7ee-4bc2-b4a4-a499ce120779)
+![grafik](https://github.com/unsignedcat/VRCTextboxSTT/assets/43730681/a0a6dacd-e7ee-4bc2-b4a4-a499ce120779)
 - 7tv support in browsersouce!
-![image](https://github.com/I5UCC/VRCTextboxSTT/assets/43730681/6b701c71-9e79-49f4-9af6-1502bfe2bfe4)
-![image](https://github.com/I5UCC/VRCTextboxSTT/assets/43730681/4f05501e-ecb0-4f1a-a682-8f65aa4176b1)
+![image](https://github.com/unsignedcat/VRCTextboxSTT/assets/43730681/6b701c71-9e79-49f4-9af6-1502bfe2bfe4)
+![image](https://github.com/unsignedcat/VRCTextboxSTT/assets/43730681/4f05501e-ecb0-4f1a-a682-8f65aa4176b1)
   - put your 7tv emote set id into the obs source settings, you can find that id by clicking on your emote set on the 7tv website and taking the long string from the url. example: "https://7tv.app/emote-sets/656419ccc27ad540196752b2" the id here would be `656419ccc27ad540196752b2`
 - bump a bunch of dependencies.
 
@@ -44,7 +44,7 @@
   - a distilled version of the whisper models that is 6 times faster, 49% smaller, all at the cost of being a bit less accurate.
   - Currently available are only distil-medium and distil-large-v2, both are currently not Multilingual, so english only.
   - you need to select the models manually! <br>
-![282268698-e65906da-1ce6-4cf4-b659-d7874d18a5c7](https://github.com/I5UCC/VRCTextboxSTT/assets/43730681/59bf2410-2265-47a5-8cbe-7a4b49a4c3d4)
+![282268698-e65906da-1ce6-4cf4-b659-d7874d18a5c7](https://github.com/unsignedcat/VRCTextboxSTT/assets/43730681/59bf2410-2265-47a5-8cbe-7a4b49a4c3d4)
 
 ### v1.8.5 Changelog
 - fix sending KAT_Pointer even tho KAT is turned off in the settings (for real this time)
